@@ -25,7 +25,7 @@
 ![image](https://github.com/user-attachments/assets/5e994d87-57fb-4e3d-861f-963cd90d4345)
 
 ## Paso 9. Picamos en descargar y esperamos 
-[image](https://github.com/user-attachments/assets/2e4787ed-112b-4d2f-9ef9-ab5dc1e2aa04)
+![image](https://github.com/user-attachments/assets/2e4787ed-112b-4d2f-9ef9-ab5dc1e2aa04)
 
 ## Paso 10. Una vez finazalido ya contamos con NetBeans y Java en el sistema
 ![image](https://github.com/user-attachments/assets/3ce84fad-a16f-4442-b4e9-c508b2632b49)
