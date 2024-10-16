@@ -25,5 +25,4 @@ Escribimos nuestro primer proyecto
 Probamos el proyecto aplastando **f6**
 ![image](https://github.com/user-attachments/assets/6f8ef6f3-6a9c-46f1-8a7a-c76af2d7e744)
 
-## 7. Paso siete
 
